@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+# renders and intermediate builds (videos go to GitHub Releases)
+build/
+build_duo/
+out*/**
+!out*/
+!out*/review_*.md
+!out_reel/STATUS.md
+handoff_로드맵영상/
