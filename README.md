@@ -1,19 +1,19 @@
-# 물류 피킹 로봇 로드맵 · Isaac Sim 컨셉 영상 (Phase 1–4)
+# 물류 피킹 로봇 로드맵: Isaac Sim 컨셉 영상 (Phase 1–4)
 
 물류 피킹 로봇을 네 단계(Phase 1–4)로 키워 가는 로드맵을 Isaac Sim 컨셉 영상으로 만든 코드입니다.
 로봇 동작은 모두 스크립트로 짠 궤적(키프레임 + IK + 3차 보간)이고, 학습된 정책이 아닙니다.
 
-영상은 저장소에 넣지 않고 **[Releases](../../releases)** 에 올렸습니다.
+영상은 저장소에 넣지 않고 [Releases](../../releases)에 올렸습니다.
 처음 보신다면 `roadmap_reel_phase1-4_ko_narr.mp4`(한국어 음성과 자막, 5분 2초)부터 보시면 됩니다.
 
 ## 단계별 내용
 
 | Phase | 하드웨어 | 하는 일 | 스크립트 |
 |---|---|---|---|
-| 1 · 데스크 양팔 | SO-ARM101 ×2 (보라) · reBot Arm B601-DM ×2, 벤치 2개 | 피킹 → SKU 태그 스캔 → 핸드오버 → 적재 | `phase1_duo.py`, `concept_cell.py`, `rebot_cell.py` |
-| 2 · 모바일 양팔 | XLeRobot 스타일 3단 카트 + SO-ARM101 ×2 | 스테이션 이동 → 같은 작업 → 이탈 | `phase2_xlerobot.py` |
-| 3 · 컨베이어 스테이션 | RB-Y1 모델 + 퀵 툴 체인저 (그리퍼 ↔ 흡착) | 입고 토트 스캔 → 툴 교체 → 주문 토트 → PLC 배출 | `phase3_conveyor.py`, `phase3_conveyor_render.py` |
-| 4 · 툴 확장 + 다대 운용 | Phase 3 로봇 ×3, 툴 6종, 스테이션 2곳, 충전기 2대 | 툴 매칭 배차 · 배터리 기반 로봇 교대 | `phase4_fleet.py`, `phase4_fleet_render.py` |
+| 1. 데스크 양팔 | SO-ARM101 ×2 (보라), reBot Arm B601-DM ×2, 벤치 2개 | 피킹, SKU 태그 스캔, 핸드오버, 적재 | `phase1_duo.py`, `concept_cell.py`, `rebot_cell.py` |
+| 2. 모바일 양팔 | XLeRobot 스타일 3단 카트 + SO-ARM101 ×2 | 스테이션 이동, 같은 작업, 이탈 | `phase2_xlerobot.py` |
+| 3. 컨베이어 스테이션 | RB-Y1 모델 + 퀵 툴 체인저 (그리퍼와 흡착을 바꿔 낌) | 입고 토트 스캔, 툴 교체, 주문 토트, PLC 배출 | `phase3_conveyor.py`, `phase3_conveyor_render.py` |
+| 4. 툴 확장 + 다대 운용 | Phase 3 로봇 ×3, 툴 6종, 스테이션 2곳, 충전기 2대 | 툴 매칭 배차, 배터리 기반 로봇 교대 | `phase4_fleet.py`, `phase4_fleet_render.py` |
 
 Phase 4는 더 비싼 손을 다는 대신, Phase 3와 같은 하드웨어에 툴과 로봇 대수를 늘리는 방향입니다.
 다관절 핸드는 아직 정하지 않았고, 하게 되면 Phase 5 후보입니다.
